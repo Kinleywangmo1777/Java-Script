@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Intro</title>
+    <script src="../JS/intro.js"></script>
+    <script>
+        function changecontent(){
+        document.getElementById("div2").innerHTML= "Orange";      
+    }
+    </script>
+</head>
+<body>
+    <div id="div1">Hello</div>
+    <button onclick='document.getElementById("div1").innerHTML= "Kuzu Zangpo"'>Click Me</button>
+    <br>
+    <div id="div2">Apple</div>
+    <button ondblclick="changecontent()">Try Me</button>
+    <div id="div3">Red</div>
+    <button ondblclick="changecolor()">Change color</button>
+</body>
+</html>
